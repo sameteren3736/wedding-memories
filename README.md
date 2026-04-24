@@ -1,4 +1,4 @@
-# Anı Kutusu - Wedding Memory Sharing Platform
+﻿# Anı Kutusu - Wedding Memory Sharing Platform
 
 Luxury wedding memory sharing platform built with Next.js 15, Supabase, and Tailwind CSS.
 
@@ -211,4 +211,5 @@ MIT License - feel free to use for personal or commercial projects.
 ## Support
 
 For questions or issues, please contact the developer.
+
 
